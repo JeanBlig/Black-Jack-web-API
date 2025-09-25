@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url("/static/images/Table.png");
+    background-size: cover;   
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.overlay {
+    height: 100%;
+    display: flex;
+    flex-direction: column;         
+    justify-content: space-between; 
+    align-items: center;            
+}
+
+.card-row {
+    display: flex;
+    gap: 10px;
+}
+
+.dealer { margin-top: 40px; }
+.player { margin-bottom: 40px; }
+
+.top-controls {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.bet-input {
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 100px;
+}
+
+.play-btn, .bottom-buttons button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.play-btn { background: #2ecc71; }
+.bottom-buttons button { background: #3498db; }
+
+.play-btn:hover, .bottom-buttons button:hover {
+    background: #1d6fa5;
+}
+
+.bottom-buttons {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+}

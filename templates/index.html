@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blackjack</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Top-left controls -->
+    <div class="top-controls">
+        <input type="number" id="bet" class="bet-input" placeholder="Bet size">
+        <button onclick="startGame()" class="play-btn">Play Bet</button>
+    </div>
+
+    <!-- Bottom-left controls -->
+    <div class="bottom-buttons">
+        <button onclick="hit()" class="hit-btn">Hit</button>
+        <button onclick="stand()" class="stand-btn">Stand</button>
+    </div>
+
+    <!-- Card display -->
+    <div class="overlay">
+        <div id="dealer" class="dealer card-row"></div>
+        <div id="player" class="player card-row"></div>
+    </div>
+
+    <!-- Chips display -->
+    <div id="chips" style="position:absolute; top:20px; right:20px; font-size:20px; color:white;">
+        Chips: 100
+    </div>
+    
+    <div id="result" style="position:absolute; bottom:100px; right:20px; font-size:22px; color:yellow;">
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
